@@ -5,3 +5,5 @@ https://dc-global-16scw-livepush.akamaized.net/live_cdn/ns1ixyyF4ZEzI/emStCJivme
 https://reflect-dayton-access-tv.cablecast.tv/live-8/live/live.m3u8
 #EXTINF:-1 tvg-id="THCTV.us" tvg-name="THCTV" group-title="Horror Host TV",THCTV – Creature Features (Two Harbors, MN)
 https://reflect-two-harbors.cablecast.tv/live-2/live/live.m3u8
+#EXTINF:8864 media="true" media-dir="/The Vault" tvg-id="WJW.Tentacles.19880408",Big Chuck & Lil' John – Tentacles (April 8, 1988)
+https://archive.org/serve/1988-apr-8-tentacles/1988%20Apr%208%20-%20Tentacles.ia.mp4
