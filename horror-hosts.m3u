@@ -1,5 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="WIVM.us" tvg-name="WIVM" group-title="Horror Host TV",WIVM - Son of Ghoul
 https://dc-global-16scw-livepush.akamaized.net/live_cdn/ns1ixyyF4ZEzI/emStCJivmeAX3at/index.m3u8|User-Agent=Mozilla%2F5.0&Referer=https%3A%2F%2Flivepush.io%2F&Origin=https%3A%2F%2Flivepush.io
-#EXTINF:-1 tvg-id="TheMonsterChannel.us" tvg-name="The Monster Channel" group-title="Horror Host TV",The Monster Channel
-https://app.viloud.tv/hls/channel/a41379479a1f46923a2d1ad853245ed4.m3u8
+#EXTINF:-1 tvg-id="DATV.us" tvg-name="DATV" group-title="Horror Host TV",DATV - Dayton Ohio
+https://reflect-dayton-access-tv.cablecast.tv/live-8/live/live.m3u8
+
