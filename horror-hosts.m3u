@@ -5,6 +5,10 @@ https://dc-global-16scw-livepush.akamaized.net/live_cdn/ns1ixyyF4ZEzI/emStCJivme
 https://reflect-dayton-access-tv.cablecast.tv/live-8/live/live.m3u8
 #EXTINF:-1 tvg-id="THCTV.us" tvg-name="THCTV" group-title="Horror Host TV",THCTV – Creature Features (Two Harbors, MN)
 https://reflect-two-harbors.cablecast.tv/live-2/live/live.m3u8
+#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1980s" tvg-id="WJW.silentrunning.19800222",1980-02-22 – Silent Running
+https://archive.org/serve/BCLJSilentRunning2221980/BCLJ%20Silent%20Running%202-22-1980.mp4
+#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1980s" tvg-id="WJW.silentrunning.19820910",1982-09-10 – Silent Running
+https://archive.org/serve/BCLjSilentRunning/BC%26Lj%20Silent%20Running.mp4
 #EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1980s" tvg-id="WJW.AndNowtheScreamingStarts.19830617",1983-06-17 – And Now the Screaming Starts!
 https://archive.org/serve/1983-june-17-and-now-the-screaming-starts/1983%20June%2017%20-%20And%20Now%20the%20Screaming%20Starts.ia.mp4
 #EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1980s" tvg-id="WJW.ThePeopleThatTimeForgot.19830923",1983-09-23 – The People That Time Forgot
@@ -13,6 +17,10 @@ https://archive.org/serve/1983-sep.-23-the-people-that-time-forgot/1983%20Sep.%2
 https://archive.org/serve/1984-jun-22-killer-bees/Killer%20Bees%20SD.ia.mp4
 #EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1980s" tvg-id="WJW.TheSeveredArm.19860815",1986-08-15 – The Severed Arm
 https://archive.org/serve/bc-lj-the-severed-arm-aug-15-1986/BC%26LJ%20The%20Severed%20Arm%20Aug%2015%2C%201986.ia.mp4
+#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1980s" tvg-id="WJW.wayoutwestcolorized.19861107",1986-11-07 – Way Out West (Colorized)
+https://archive.org/serve/bcljwayoutwest11786/BC%20%26%20LJ%20Way%20Out%20West%2011-7-86.mp4
+#EXTINF:7750 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1980s" tvg-id="WJW.theabominabledrphibes.19870327",1987-03-27 – The Abominable Dr. Phibes
+https://archive.org/serve/BCLJAGlimpseOfHell/BC%26LJ%20The%20Abominable%20Dr.%20Phibes%2003-27-87.mp4
 #EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1980s" tvg-id="WJW.DraculaPrinceofDarkness.19871023",1987-10-23 – Dracula, Prince of Darkness
 https://archive.org/serve/bc-lj-dracula-prince-of-darkness-10-23-1987/BC%26LJ%2C%20Dracula%2C%20Prince%20of%20Darkness%2010-23-1987.ia.mp4
 #EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1980s" tvg-id="WJW.AttheEarthsCore.19880304",1988-03-04 – At the Earth's Core
@@ -41,41 +49,155 @@ https://archive.org/serve/1989-oct-28-motel-hell/1989%20Oct%2028%20-%20Motel%20H
 https://archive.org/serve/1989-oct-28-twice-told-tales/1989%20Oct%2028%20-%20Twice%20Told%20Tales.ia.mp4
 #EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1980s" tvg-id="WJW.TheMummy.19891111",1989-11-11 – The Mummy
 https://archive.org/serve/bclj-nov-11-1989/BCLJ%20%20Nov%2011%201989.ia.mp4
-#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Anniversary Specials" tvg-id="WJW.25YearsofFridayNights.19880930",1988-09-30 – 25 Years of Friday Nights
-https://archive.org/serve/25-years-of-friday-nights-sep-30-1988/25%20Years%20of%20Friday%20Nights%2C%20Sep%2030%2C%201988.ia.mp4
 #EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1990s" tvg-id="WJW.FearintheNight.19920725",1992-07-25 – Fear in the Night
 https://archive.org/serve/1992-jul-25-fear-in-the-night/1992%20Jul%2025%20-%20Fear%20in%20the%20Night.mp4
+#EXTINF:7252 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1990s" tvg-id="WJW.amityville3d.19930123",1993-01-23 – Amityville 3-D
+https://archive.org/serve/BCLJAGlimpseOfHell/1993%20Jan%2023%20-%20Amityville%20Horror%203D.ia.mp4
+#EXTINF:7293 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1990s" tvg-id="WJW.abbottcostellowestern.19930912",1993-09-12 – Abbott & Costello Western
+https://archive.org/serve/BCLJAGlimpseOfHell/BC%26LJ%20Abbot%20%26%20Costello%20Western%209-12-93.mp4
 #EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1990s" tvg-id="WJW.TheWraith.19941015",1994-10-15 – The Wraith
 https://archive.org/serve/1994-oct-15-the-wraith/1994%20Oct%2015%20-%20The%20Wraith.ia.mp4
+#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1990s" tvg-id="WJW.gunghoveteranstribute.19950630",1995-06-30 – Gung Ho (Veterans Tribute)
+https://archive.org/serve/BCLJGungHo063095/BC%26LJ%20Gung%20Ho%2006-30-95.mp4
+#EXTINF:9817 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1990s" tvg-id="WJW.nightofthelivingdead.19950808",1995-08-08 – Night of the Living Dead
+https://archive.org/serve/BCLJTheLostContinent/BcljNotld08-08-95.mp4
 #EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1990s" tvg-id="WJW.GodzillavsMothra.19950929",1995-09-29 – Godzilla vs. Mothra (Lost Tapes Night)
 https://archive.org/serve/1995-sep-29-godzilla-v-mothra_202409/1995%20Sep%2029%20-%20Godzilla%20v%20Mothra.mp4
+#EXTINF:8846 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1990s" tvg-id="WJW.godzillavsmothra.19960823",1996-08-23 – Godzilla vs. Mothra
+https://archive.org/serve/BCLJTheLostContinent/BcljGodzillaVMothra08-23-96.mp4
 #EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1990s" tvg-id="WJW.KingdomoftheSpiders.19960913",1996-09-13 – Kingdom of the Spiders
 https://archive.org/serve/1996-sept-13-kingdom-of-the-spiders/1996%20Sept%2013%20-%20Kingdom%20of%20the%20Spiders.ia.mp4
 #EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1990s" tvg-id="WJW.MonsterZero.19961122",1996-11-22 – Monster Zero
 https://archive.org/serve/1996-nov-22-monster-zero/1996%20Nov%2022%20-%20Monster%20Zero.ia.mp4
+#EXTINF:7441 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1990s" tvg-id="WJW.fearghoularditribute.19970214",1997-02-14 – Fear (Ghoulardi Tribute)
+https://archive.org/serve/BCLJAGlimpseOfHell/1997%20Feb%2014.%20Fear%2C%20Ghoulardi%20Tribute.ia.mp4
+#EXTINF:7002 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1990s" tvg-id="WJW.easymoney.19970322",1997-03-22 – Easy Money
+https://archive.org/serve/BCLJAGlimpseOfHell/BCLJ%20Easy%20Money%2C%20Mar%2022%2C%201997.ia.mp4
+#EXTINF:8905 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1990s" tvg-id="WJW.rocketship.19970711",1997-07-11 – Rocketship
+https://archive.org/serve/BCLJAGlimpseOfHell/BCLJ%20Rocketship%2C%20Jul%2011%2C%201997.ia.mp4
+#EXTINF:8905 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1990s" tvg-id="WJW.976evil.19970822",1997-08-22 – 976-EVIL
+https://archive.org/serve/BCLJAGlimpseOfHell/BCLJ%20976-Evil%2C%20Aug%2022%2C%201997.ia.mp4
 #EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1990s" tvg-id="WJW.CurseoftheBlackWidow.19970905",1997-09-05 – Curse of the Black Widow
 https://archive.org/serve/1997-sep-5-curse-of-the-black-widow/1997%20Sep%205%20-%20Curse%20of%20the%20Black%20Widow.ia.mp4
+#EXTINF:8915 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1990s" tvg-id="WJW.hiderinthehouse.19980130",1998-01-30 – Hider in the House
+https://archive.org/serve/BCLJAGlimpseOfHell/1998%20Jan%2030%20-%20Hider%20in%20the%20House.ia.mp4
+#EXTINF:8935 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1990s" tvg-id="WJW.chaplin.19980206",1998-02-06 – Chaplin
+https://archive.org/serve/BCLJAGlimpseOfHell/BCLJ%20Chaplin%2C%20Feb%206%2C%201998.ia.mp4
+#EXTINF:8910 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1990s" tvg-id="WJW.thunderheart.19980404",1998-04-04 – Thunderheart
+https://archive.org/serve/BCLJAGlimpseOfHell/BCLJ%20Thunderheart%2C%20Apr%204%2C%201998%20.ia.mp4
+#EXTINF:8911 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1990s" tvg-id="WJW.americangigolo.19980508",1998-05-08 – American Gigolo
+https://archive.org/serve/BCLJAGlimpseOfHell/BCLJ%20Amer%20Gigolo%20May8%2C%201998%20.ia.mp4
+#EXTINF:8981 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1990s" tvg-id="WJW.thebuddyhollystory.19980522",1998-05-22 – The Buddy Holly Story
+https://archive.org/serve/BCLJAGlimpseOfHell/BCLJ%20Buddy%20Holly%20May%2022%2C%201998%20.ia.mp4
+#EXTINF:9009 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1990s" tvg-id="WJW.tracesofred.19980918",1998-09-18 – Traces of Red
+https://archive.org/serve/BCLJAGlimpseOfHell/BCLJ%20Traces%20of%20Red%2C%20Sep%2018%2C%201998%20.ia.mp4
+#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/2000s" tvg-id="WJW.thebrainthatwouldntdieghoulardinight.20001103",2000-11-03 – The Brain That Wouldn't Die (Ghoulardi Night)
+https://archive.org/serve/BCLJGhoulardiNight2000/BcljGhoulardiNight2000.mp4
 #EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/2000s" tvg-id="WJW.Critters3.20010928",2001-09-28 – Critters 3 (Cedar Point with Elvira)
 https://archive.org/serve/2001-sept-28-critters-3/2001%20Sept%2028%20-%20Critters%203.ia.mp4
+#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/2000s" tvg-id="WJW.anightmareonelmstreet2.20011026",2001-10-26 – A Nightmare on Elm Street 2
+https://archive.org/serve/bclj-nightmare-on-elm-st-2/BCLJ%20Nightmare%20on%20Elm%20St%202.ia.mp4
+#EXTINF:10709 media="true" media-dir="/The Vault/Big Chuck & Lil' John/2000s" tvg-id="WJW.therussiahouse.20020412",2002-04-12 – The Russia House
+https://archive.org/serve/BCLJAGlimpseOfHell/BCLJ%20Russia%20House%2C%20Apr%2012%2C%202002%20.ia.mp4
+#EXTINF:8971 media="true" media-dir="/The Vault/Big Chuck & Lil' John/2000s" tvg-id="WJW.americanhistoryx.20020920",2002-09-20 – American History X
+https://archive.org/serve/BCLJAGlimpseOfHell/BCLJ%20Amer%20Hist.%20X%20Sep%2020%2C%202002%20.ia.mp4
 #EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/2000s" tvg-id="WJW.Delirious.20030809",2003-08-09 – Delirious
 https://archive.org/serve/2003-aug-9-delirious/2003%20Aug%209%20-%20Delirious.ia.mp4
 #EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/2000s" tvg-id="WJW.Spaceballs.20040124",2004-01-24 – Spaceballs
 https://archive.org/serve/2004-jan-24-spaceballs/2004%20Jan%2024%20-%20Spaceballs.ia.mp4
 #EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/2000s" tvg-id="WJW.RedDawn.20041120",2004-11-20 – Red Dawn
 https://archive.org/serve/11-20-2004-red-dawn/11-20-2004%20Red%20Dawn.ia.mp4
+#EXTINF:7384 media="true" media-dir="/The Vault/Big Chuck & Lil' John/2000s" tvg-id="WJW.ramboiii.20050122",2005-01-22 – Rambo III
+https://archive.org/serve/BCLJTheGoodTheBadAndTheUgly/BcljRambo31-22-05.mp4
+#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/2000s" tvg-id="WJW.carrie.20050310",2005-03-10 – Carrie
+https://archive.org/serve/BCLJCarrie/BC%20%26%20LJ%2C%20Carrie.mp4
 #EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/2000s" tvg-id="WJW.QuicksilverHighway.20050806",2005-08-06 – Quicksilver Highway
 https://archive.org/serve/2005-aug-6-quicksilver/2005%20Aug%206%20-%20Quicksilver.ia.mp4
+#EXTINF:8930 media="true" media-dir="/The Vault/Big Chuck & Lil' John/2000s" tvg-id="WJW.sometimestheycomeback.20051029",2005-10-29 – Sometimes They Come Back
+https://archive.org/serve/BCLJTheLostContinent/BC%26LJ%20Sometimes%20They%20Come%20Back10-29-05.mp4
+#EXTINF:9831 media="true" media-dir="/The Vault/Big Chuck & Lil' John/2000s" tvg-id="WJW.theamityvillehorror.20060603",2006-06-03 – The Amityville Horror
+https://archive.org/serve/BCLJTheGoodTheBadAndTheUgly/BC%26LJ%20Amityville%20Horror%206-3-2006%20.mp4
+#EXTINF:8492 media="true" media-dir="/The Vault/Big Chuck & Lil' John/2000s" tvg-id="WJW.aprilmorning.20060701",2006-07-01 – April Morning
+https://archive.org/serve/BCLJTheGoodTheBadAndTheUgly/BC%20%26%20LJ%20April%20Morning%207-1-2006.mp4
+#EXTINF:8939 media="true" media-dir="/The Vault/Big Chuck & Lil' John/2000s" tvg-id="WJW.halloweenh20.20061104",2006-11-04 – Halloween H20
+https://archive.org/serve/BCLJTheGoodTheBadAndTheUgly/BC%20%26%20LJ%20Halloween%20H2O%2011-4-06.mp4
+#EXTINF:8877 media="true" media-dir="/The Vault/Big Chuck & Lil' John/2000s" tvg-id="WJW.blade.20061209",2006-12-09 – Blade
+https://archive.org/serve/BCLJTheGoodTheBadAndTheUgly/BC%20%26%20LJ%20Blade%2012-9-06.mp4
+#EXTINF:8905 media="true" media-dir="/The Vault/Big Chuck & Lil' John/2000s" tvg-id="WJW.theterminator.20070113",2007-01-13 – The Terminator
+https://archive.org/serve/BCLJTheGoodTheBadAndTheUgly/BC%20%26%20LJ%20Terminator%2001-13-07.mp4
+#EXTINF:8926 media="true" media-dir="/The Vault/Big Chuck & Lil' John/2000s" tvg-id="WJW.shortcircuit.20070120",2007-01-20 – Short Circuit
+https://archive.org/serve/BCLJTheGoodTheBadAndTheUgly/BC%26LJ%20Short%20Circuit%2001-20-07.mp4
 #EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/2000s" tvg-id="WJW.HeGotGame.20070512",2007-05-12 – He Got Game (Herb Thomas Tribute)
 https://archive.org/serve/2007-may-12-herb-thomas-he-got-game/2007%20May%2012%20-%20Herb%20Thomas%2C%20He%20Got%20Game.ia.mp4
 #EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/2000s" tvg-id="WJW.WhateverItTakes.20070512",2007-05-12 – Whatever It Takes (Jim Symanski Night)
 https://archive.org/serve/2007-may-12-whatever-it-takes-jim-szymanski-special/2007%20May%2012%20-%20Whatever%20it%20Takes%20%26%20Jim%20Szymanski%20Special.ia.mp4
+#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/2000s" tvg-id="WJW.thecouchtriplaststudiorecording.20070526",2007-05-26 – The Couch Trip (Last Studio Recording)
+https://archive.org/serve/cptthecouchtrip052607/CPT%20The%20Couch%20Trip%2005-26-07.mp4
 #EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/2000s" tvg-id="WJW.PlayingbyHeart.20070602",2007-06-02 – Playing by Heart
 https://archive.org/serve/2007-jun-2-playing-by-heart/2007%20Jun%202%20-%20Playing%20by%20Heart.ia.mp4
 #EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/2000s" tvg-id="WJW.Highwaymen.20070616",2007-06-16 – Highwaymen (Final Movie Show)
 https://archive.org/serve/2007-june-16-last-show/2007%20June%2016%20-%20Highway%20Men.ia.mp4
+#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Anniversary Specials" tvg-id="WJW.25YearsofFridayNights.19880930",1988-09-30 – 25 Years of Friday Nights
+https://archive.org/serve/25-years-of-friday-nights-sep-30-1988/25%20Years%20of%20Friday%20Nights%2C%20Sep%2030%2C%201988.ia.mp4
 #EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Anniversary Specials" tvg-id="WJW.30YearsofLaughs.19961214",1996-12-14 – 30 Years of Laughs
 https://archive.org/serve/1996-dec-14-30-years-of-laughs/1996%20Dec%2014%20-%2030%20Years%20of%20Laughs.ia.mp4
+#EXTINF:8804 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Couch Potato Theater" tvg-id="WJW.companybusiness.20061209",2006-12-09 – Company Business
+https://archive.org/serve/BCLJTheGoodTheBadAndTheUgly/CPT%20Company%20Business%2012-9-06.mp4
+#EXTINF:9139 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Couch Potato Theater" tvg-id="WJW.deceiver.20070428",2007-04-28 – Deceiver
+https://archive.org/serve/BCLJTheGoodTheBadAndTheUgly/CPT%20Deceiver%204-28-07.ia.mp4
+#EXTINF:6511 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Couch Potato Theater" tvg-id="WJW.abbottcostello.couchpotatotheater",Abbott & Costello
+https://archive.org/serve/BCLJTheGoodTheBadAndTheUgly/CPT%20Abbot%20%26%20Costello.mp4
+#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Holiday Specials" tvg-id="WJW.everafter.holidayspecials",Ever After
+https://archive.org/serve/BCLJChristmasShowEverAfter/BCLJ%20Christmas%20Show%2C%20Ever%20After.mp4
 #EXTINF:7709 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Holiday Specials" tvg-id="WJW.Miracleon34thStreet.Christmas",Miracle on 34th Street (Edited Version)
 https://archive.org/serve/bclj-xmas/BCLJ%20Xmas%2034th%20Street.ia.mp4
+#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Holiday Specials" tvg-id="WJW.santaclausreedited.holidayspecials",Santa Claus (Re-edited)
+https://archive.org/serve/BCLJChristmasSantaClaus/BCLJ%20Christmas%20Santa%20Claus.mp4
+#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Holiday Specials" tvg-id="WJW.santaclausconquersthemartians.holidayspecials",Santa Claus Conquers the Martians
+https://archive.org/serve/BCLJSantaClausConquersTheMartians/BC%20%26%20LJ%2C%20Santa%20Claus%20Conquers%20the%20Martians.mp4
 #EXTINF:6472 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Holiday Specials" tvg-id="WJW.Scrooge.Christmas",Scrooge
 https://archive.org/serve/bclj-xmas/BCLJ%20Xmas%20Scrooge.ia.mp4
+#EXTINF:7707 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Holiday Specials/Godzillathon 1995-96" tvg-id="WJW.godzilla.holidayspecialsgodzillathon199596",Godzilla
+https://archive.org/serve/BCLJGodzillathon/BCLJ%20Godzillathon%20Godzilla%20.ia.mp4
+#EXTINF:5946 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Holiday Specials/Godzillathon 1995-96" tvg-id="WJW.godzillavsmothra.holidayspecialsgodzillathon199596",Godzilla vs. Mothra
+https://archive.org/serve/BCLJGodzillathon/BCLJ%20Godzillathon%20Mothra.ia.mp4
+#EXTINF:7359 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Holiday Specials/Godzillathon 1995-96" tvg-id="WJW.rodanlongercut.holidayspecialsgodzillathon199596",Rodan (Longer Cut)
+https://archive.org/serve/BCLJGodzillathon/BCLJ%20Rodan%20R1.ia.mp4
+#EXTINF:9998 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Undated" tvg-id="WJW.aglimpseofhell.undated",A Glimpse of Hell
+https://archive.org/serve/BCLJAGlimpseOfHell/BC%26LJ%20A%20Glimpse%20of%20Hell.mp4
+#EXTINF:7387 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Undated" tvg-id="WJW.aloneinthedark.undated",Alone in the Dark
+https://archive.org/serve/BCLJAGlimpseOfHell/BC%26LJ%20Alone%20in%20the%20Dark.mp4
+#EXTINF:9149 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Undated" tvg-id="WJW.firststrike.undated",First Strike
+https://archive.org/serve/BCLJAGlimpseOfHell/BC%26LJ%20First%20Strike.mp4
+#EXTINF:7302 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Undated" tvg-id="WJW.ironeagleii.undated",Iron Eagle II
+https://archive.org/serve/BCLJTheGoodTheBadAndTheUgly/BC%26LJ%20Iron%20Eagle%202.mp4
+#EXTINF:8817 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Undated" tvg-id="WJW.k9000.undated",K-9000
+https://archive.org/serve/BCLJTheGoodTheBadAndTheUgly/BC%26LJ%20K-9000.mp4
+#EXTINF:8892 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Undated" tvg-id="WJW.killdozer.undated",Killdozer
+https://archive.org/serve/BCLJAGlimpseOfHell/BC%26LJ%20Kill%20Dozer.mp4
+#EXTINF:8309 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Undated" tvg-id="WJW.kingdinosaur.undated",King Dinosaur
+https://archive.org/serve/BCLJAGlimpseOfHell/BC%20%26%20LJ%20King%20Dinosaur.mp4
+#EXTINF:9733 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Undated" tvg-id="WJW.outofthedark.undated",Out of the Dark
+https://archive.org/serve/BCLJAGlimpseOfHell/BcljOutOfTheDark_converted.mp4
+#EXTINF:5832 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Undated" tvg-id="WJW.robotmonster.undated",Robot Monster
+https://archive.org/serve/BCLJAGlimpseOfHell/BcljRobotMonster_converted.mp4
+#EXTINF:8929 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Undated" tvg-id="WJW.rushhour.undated",Rush Hour
+https://archive.org/serve/BCLJTheGoodTheBadAndTheUgly/BC%20%26%20LJ%20Rush%20Hour.mp4
+#EXTINF:8919 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Undated" tvg-id="WJW.simonbirch.undated",Simon Birch
+https://archive.org/serve/BCLJTheGoodTheBadAndTheUgly/BC%20%26%20LJ%20Simon%20Birch.mp4
+#EXTINF:6758 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Undated" tvg-id="WJW.theatomicbrain.undated",The Atomic Brain
+https://archive.org/serve/BCLJTheGoodTheBadAndTheUgly/BC%26LJ%20Atomic%20Brain.mp4
+#EXTINF:9167 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Undated" tvg-id="WJW.thebat.undated",The Bat
+https://archive.org/serve/BCLJAGlimpseOfHell/BcljTheBat.mp4
+#EXTINF:8895 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Undated" tvg-id="WJW.thecrawlinghand.undated",The Crawling Hand
+https://archive.org/serve/BCLJAGlimpseOfHell/BC%26LJ%20The%20Crawling%20Hand.ia.mp4
+#EXTINF:7811 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Undated" tvg-id="WJW.thedevilsown.undated",The Devil's Own
+https://archive.org/serve/BCLJAGlimpseOfHell/BC%26LJ%20The%20Devil%27s%20Own.mp4
+#EXTINF:7374 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Undated" tvg-id="WJW.theexorcist.undated",The Exorcist
+https://archive.org/serve/BCLJAGlimpseOfHell/BC%26LJ%20The%20Exorcist.mp4
+#EXTINF:10321 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Undated" tvg-id="WJW.thegoodthebadandtheugly.undated",The Good, the Bad and the Ugly
+https://archive.org/serve/BCLJTheGoodTheBadAndTheUgly/BC%26LJ%20The%20Good%2C%20The%20Bad%20and%20The%20Ugly.mp4
+#EXTINF:8348 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Undated" tvg-id="WJW.thelostcontinent.undated",The Lost Continent
+https://archive.org/serve/BCLJTheLostContinent/BC%26LJ%2C%20The%20Lost%20Continent.mp4
+#EXTINF:8477 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Undated" tvg-id="WJW.tomcats.undated",Tomcats
+https://archive.org/serve/BCLJTheGoodTheBadAndTheUgly/BC%26LJ%20Tomcats.mp4
