@@ -1,6 +1,3 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="WIVM.us" tvg-name="WIVM" group-title="Horror Host TV",WIVM - Son of Ghoul
-#EXTVLCOPT:http-referrer=http://www.wivmtv.com/livestream.htm
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#KODIPROP:inputstream=inputstream.ffmpeg
-https://dc-global-16scw-livepush.akamaized.net/live_cdn/ns1ixyyF4ZEzI/emStCJivmeAX3at/index.m3u8
+https://dc-global-16scw-livepush.akamaized.net/live_cdn/ns1ixyyF4ZEzI/emStCJivmeAX3at/index.m3u8|User-Agent=Mozilla%2F5.0&Referer=https%3A%2F%2Flivepush.io%2F&Origin=https%3A%2F%2Flivepush.io
