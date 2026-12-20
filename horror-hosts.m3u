@@ -5,5 +5,41 @@ https://dc-global-16scw-livepush.akamaized.net/live_cdn/ns1ixyyF4ZEzI/emStCJivme
 https://reflect-dayton-access-tv.cablecast.tv/live-8/live/live.m3u8
 #EXTINF:-1 tvg-id="THCTV.us" tvg-name="THCTV" group-title="Horror Host TV",THCTV – Creature Features (Two Harbors, MN)
 https://reflect-two-harbors.cablecast.tv/live-2/live/live.m3u8
-#EXTINF:8864 media="true" media-dir="/The Vault" tvg-id="WJW.Tentacles.19880408",Big Chuck & Lil' John – Tentacles (April 8, 1988)
+#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1980s" tvg-id="WJW.AndNowtheScreamingStarts.19830617",1983-06-17 – And Now the Screaming Starts!
+https://archive.org/serve/1983-june-17-and-now-the-screaming-starts/1983%20June%2017%20-%20And%20Now%20the%20Screaming%20Starts.ia.mp4
+#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1980s" tvg-id="WJW.ThePeopleThatTimeForgot.19830923",1983-09-23 – The People That Time Forgot
+https://archive.org/serve/1983-sep.-23-the-people-that-time-forgot/1983%20Sep.%2023%2C%20The%20People%20that%20Time%20Forgot.ia.mp4
+#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1980s" tvg-id="WJW.KillerBees.19840622",1984-06-22 – Killer Bees
+https://archive.org/serve/1984-jun-22-killer-bees/Killer%20Bees%20SD.ia.mp4
+#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1980s" tvg-id="WJW.TheSeveredArm.19860815",1986-08-15 – The Severed Arm
+https://archive.org/serve/bc-lj-the-severed-arm-aug-15-1986/BC%26LJ%20The%20Severed%20Arm%20Aug%2015%2C%201986.ia.mp4
+#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1980s" tvg-id="WJW.DraculaPrinceofDarkness.19871023",1987-10-23 – Dracula, Prince of Darkness
+https://archive.org/serve/bc-lj-dracula-prince-of-darkness-10-23-1987/BC%26LJ%2C%20Dracula%2C%20Prince%20of%20Darkness%2010-23-1987.ia.mp4
+#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1980s" tvg-id="WJW.AttheEarthsCore.19880304",1988-03-04 – At the Earth's Core
+https://archive.org/serve/1988-mar-4-at-the-earths-core/1988%20Mar%204%20-%20At%20The%20Earths%20Core.ia.mp4
+#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1980s" tvg-id="WJW.TheMonsterClub.19880401",1988-04-01 – The Monster Club
+https://archive.org/serve/1988-apr-1-monster-club/1988%20Apr%201%20-%20Monster%20Club.ia.mp4
+#EXTINF:8864 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1980s" tvg-id="WJW.Tentacles.19880408",1988-04-08 – Tentacles
 https://archive.org/serve/1988-apr-8-tentacles/1988%20Apr%208%20-%20Tentacles.ia.mp4
+#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1980s" tvg-id="WJW.TheValleyofGwangi.19880422",1988-04-22 – The Valley of Gwangi
+https://archive.org/serve/bclj-valley-of-gwangi-04-22-88/BCLJ%20Valley%20of%20Gwangi%2004-22-88.ia.mp4
+#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1980s" tvg-id="WJW.TheGumballRally.19880506",1988-05-06 – The Gumball Rally
+https://archive.org/serve/1988-may-6-the-gumball-rally/1988%20May%206%20-%20The%20Gumball%20Rally%20.ia.mp4
+#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1980s" tvg-id="WJW.DrWhoandtheDaleks.19880902",1988-09-02 – Dr. Who and the Daleks
+https://archive.org/serve/bclj-dr-who-9-2-1988/BCLJ%20Dr%20Who%209-2-1988.ia.mp4
+#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1980s" tvg-id="WJW.FrankensteinCreatedWoman.19890204",1989-02-04 – Frankenstein Created Woman
+https://archive.org/serve/1989-feb-4-frankenstein-created-woman_202402/1989%20Feb%204%20-%20Frankenstein%20Created%20Woman.ia.mp4
+#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1980s" tvg-id="WJW.LegendoftheWerewolf.19890211",1989-02-11 – Legend of the Werewolf
+https://archive.org/serve/1989-feb-11-legend-of-the-werewolf-converted/1989%20Feb%2011%20-%20Legend%20of%20the%20Werewolf_converted.ia.mp4
+#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1980s" tvg-id="WJW.Futureworld.19890304",1989-03-04 – Futureworld
+https://archive.org/serve/1989-mar-4-future-world/1989%20Mar%204%20-%20Future%20World.ia.mp4
+#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1980s" tvg-id="WJW.BeyondandBack.19890325",1989-03-25 – Beyond and Back
+https://archive.org/serve/1989-mar-25-beyond-and-back/1989%20Mar%2025%20-%20Beyond%20and%20Back.ia.mp4
+#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1980s" tvg-id="WJW.MotelHell.19891028",1989-10-28 – Motel Hell
+https://archive.org/serve/1989-oct-28-motel-hell/1989%20Oct%2028%20-%20Motel%20Hell.ia.mp4
+#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1980s" tvg-id="WJW.TwiceToldTales.19891028",1989-10-28 – Twice-Told Tales
+https://archive.org/serve/1989-oct-28-twice-told-tales/1989%20Oct%2028%20-%20Twice%20Told%20Tales.ia.mp4
+#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/1980s" tvg-id="WJW.TheMummy.19891111",1989-11-11 – The Mummy
+https://archive.org/serve/bclj-nov-11-1989/BCLJ%20%20Nov%2011%201989.ia.mp4
+#EXTINF:-1 media="true" media-dir="/The Vault/Big Chuck & Lil' John/Anniversary Specials" tvg-id="WJW.25YearsofFridayNights.19880930",1988-09-30 – 25 Years of Friday Nights
+https://archive.org/serve/25-years-of-friday-nights-sep-30-1988/25%20Years%20of%20Friday%20Nights%2C%20Sep%2030%2C%201988.ia.mp4
