@@ -3,6 +3,5 @@
 https://dc-global-16scw-livepush.akamaized.net/live_cdn/ns1ixyyF4ZEzI/emStCJivmeAX3at/index.m3u8|User-Agent=Mozilla%2F5.0&Referer=https%3A%2F%2Flivepush.io%2F&Origin=https%3A%2F%2Flivepush.io
 #EXTINF:-1 tvg-id="DATV.us" tvg-name="DATV" group-title="Horror Host TV",DATV – After Hours Cinema (Dayton, OH)
 https://reflect-dayton-access-tv.cablecast.tv/live-8/live/live.m3u8
-
-
-
+#EXTINF:-1 tvg-id="THCTV.us" tvg-name="THCTV" group-title="Horror Host TV",THCTV – Creature Features (Two Harbors, MN)
+https://reflect-two-harbors.cablecast.tv/live-2/live/live.m3u8
